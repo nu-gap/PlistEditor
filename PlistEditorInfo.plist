@@ -1,0 +1,46 @@
+/* SPDX-License-Identifier: BSD-2-Clause */
+/* Copyright (c) 2026 Joseph Maloney */
+{
+  ApplicationName = "Plist Editor";
+  ApplicationDescription = "Opens, checks and edits property lists";
+  ApplicationRelease = "0.1";
+  Copyright = "Copyright (c) 2026 Joseph Maloney";
+  CopyrightDescription = "Released under the BSD 2-Clause licence.";
+  CFBundleIdentifier = "com.pkgdemon.PlistEditor";
+  CFBundleName = "Plist Editor";
+  NSIcon = "PlistEditor.png";
+  NSTypes = (
+    {
+      NSName = "Property List";
+      NSHumanReadableName = "Property list";
+      NSUnixExtensions = ( plist );
+      NSIcon = "PlistEditor.png";
+      NSRole = Editor;
+      NSDocumentClass = PEDocument;
+    },
+    {
+      NSName = "Strings File";
+      NSHumanReadableName = "Strings file";
+      NSUnixExtensions = ( strings );
+      NSIcon = "PlistEditor.png";
+      NSRole = Editor;
+      NSDocumentClass = PEDocument;
+    }
+  );
+  CFBundleDocumentTypes = (
+    {
+      CFBundleTypeName = "Property List";
+      CFBundleTypeExtensions = ( plist );
+      CFBundleTypeIconFile = "PlistEditor.png";
+      CFBundleTypeRole = Editor;
+      NSDocumentClass = PEDocument;
+    },
+    {
+      CFBundleTypeName = "Strings File";
+      CFBundleTypeExtensions = ( strings );
+      CFBundleTypeIconFile = "PlistEditor.png";
+      CFBundleTypeRole = Editor;
+      NSDocumentClass = PEDocument;
+    }
+  );
+}
